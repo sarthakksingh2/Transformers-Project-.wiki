@@ -1,7 +1,7 @@
 # TRANSFORMER PROJECT 
  This repository contains the basics and implementation of Transformer in Machine Learning. 
 
-## EXPLAINATION 
+## EXPLANATION 
   Transformer is a kind of neural network type of deep learning model/architecture that transforms one type of input into another type of output. They don't need text from start to end they soak in all at once in parallel.
 It learns context and thus generates the meaning by tracking the relationships in the sequential data just like the words in a sentence.
 
@@ -29,6 +29,9 @@ The aim of the transformer is to adjust the embeddings so that they don't merely
 Th vectors flows through the network including different attention blocks, the computation to perform to produce a prediction of the next token which is entirely a function of last vector in sequence. Attention blocks allows the mechanism to move information one embeddings to another to make information more richer and logical. Updation in mechanism is done so that the vector is updated in more specific direction that more specifically encodes the word to make logic. 
 Many different heads run in parallel.
 Initial embedding for each word is high dimensional vector that encodes the meaning of that particular word with no context & also encode the position.
+
+> _Parallelizable means that we can run huge number of computations in a short time using GPUs_
+
 
 Query vector -> q , 
 Second Matrix -> Key matrix.  
