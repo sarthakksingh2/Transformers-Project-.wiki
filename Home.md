@@ -30,8 +30,23 @@ Th vectors flows through the network including different attention blocks, the c
 Many different heads run in parallel.
 Initial embedding for each word is high dimensional vector that encodes the meaning of that particular word with no context & also encode the position.
 
-Query vector -> q
-Second Matrix -> Key matrix 
-To measure how well each key matches each query we compute a dot product between each possible key-query pair.    
+Query vector -> q , 
+Second Matrix -> Key matrix.  
+To measure how well each key matches each query we compute a dot product between each possible key-query pair. 
 
- 
+We compute a softmax along each one of columns to normalize the values and then the grid is filled with softmax values. It gives weights according to how relevant the word on left is corresponding value at top, this grid is called attention pattern. 
+   
+ **Attention (Q,K,V) = softmax (QK^T/√dk) V**
+
+where, K = Key, 
+       V = Values, 
+Q & K represents full array of Query, 
+     QK^T -> way to represent the grid of all possible dot products between pairs of Key & Queries , 
+      √dk -> Square root of the dimension in Key Query Space. 
+
+_We divide by √dk to atten numerical stability._
+
+
+**Value Parameter = #Query Parameter + #Key Parameter**
+
+The attention pattern size is equal to square of the context size.
