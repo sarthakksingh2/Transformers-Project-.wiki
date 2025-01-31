@@ -26,4 +26,6 @@ In Deep Learning Tunable Parameters are set up which are known as Weights and th
  It is the first step transformer. In this each token is associated with a high dimensional vector, called embedding (words -> vectors).
 The aim of the transformer is to adjust the embeddings so that they don't merely encode an individual word but instead they make much logical contextual meaning. 
 
+Th vectors flows through the network including different attention blocks, the computation to perform to produce a prediction of the next token which is entirely a function of last vector in sequence. 
+
  
