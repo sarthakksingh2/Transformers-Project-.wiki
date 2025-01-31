@@ -20,3 +20,10 @@ It is repetitions of Attention and Multi-layer Perceptron and all these operatio
 In Deep Learning Tunable Parameters are set up which are known as Weights and the only way these parameters interact with data is through weighted sum. In Deep Learning there is pile of matrices (By Backpropagation). The weights are arranged in Matrices.
 
 * GPT or Generative Pre Trained Transformer uses a specific kind of neural network and converts one type to another like text to voice, text to image, etc. They learn from a massive amount of data i.e.Pre Trained and are bots that generates new text by the process of repeated prediction and sampling. Inside Matrix Vector Multiplication goes on. Break Lines into small chunks/tokens and turn it into vectors. All words -> Embedded Matrix. The dot product involve multiplying and the desired output is in probability distribution (Unembedding). 
+
+### Attention Mechanism
+ 
+ It is the first step transformer. In this each token is associated with a high dimensional vector, called embedding (words -> vectors).
+The aim of the transformer is to adjust the embeddings so that they don't merely encode an individual word but instead they make much logical contextual meaning. 
+
+ 
