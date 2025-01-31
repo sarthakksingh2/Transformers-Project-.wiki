@@ -28,6 +28,10 @@ The aim of the transformer is to adjust the embeddings so that they don't merely
 
 Th vectors flows through the network including different attention blocks, the computation to perform to produce a prediction of the next token which is entirely a function of last vector in sequence. Attention blocks allows the mechanism to move information one embeddings to another to make information more richer and logical. Updation in mechanism is done so that the vector is updated in more specific direction that more specifically encodes the word to make logic. 
 Many different heads run in parallel.
-Initial embedding for each word is high dimensional vector that encodes the meaning of that particular word with no context & also encode the position.  
+Initial embedding for each word is high dimensional vector that encodes the meaning of that particular word with no context & also encode the position.
+
+Query vector -> q
+Second Matrix -> Key matrix 
+To measure how well each key matches each query we compute a dot product between each possible key-query pair.    
 
  
