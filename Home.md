@@ -50,3 +50,24 @@ _We divide by √dk to atten numerical stability._
 **Value Parameter = #Query Parameter + #Key Parameter**
 
 The attention pattern size is equal to square of the context size.
+
+### MLP - Multi Layer Perceptron 
+
+Each individual vector from the sequence goes through a short series of operations and in end we get another vector with same dimension. The other vector is added to the origional vector that flows in and the sum is the result flowing out. 
+
+It is applied to every vector in sequence associated with every token in the input & it happens in Parallel.
+
+MLP has three layers :-
+
+1. Input Layer - Where the raw data enters the network.
+2. Hidden Layer - These layers process the data & learn patterns.
+3. Output Layer - Final layer that gives the result. 
+
+**W + E + B = Intermediate Vector** 
+   
+where, B = Bias Vector
+
+Large Intermediate Vector is passed through Non-Linear function, called as Rectified Linear Unit or ReLU.
+IN ReLU we get the Graph of the vector. 
+
+It is somewhat like the behaviour of an AND Gate.   
