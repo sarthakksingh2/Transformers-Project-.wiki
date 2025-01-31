@@ -1,0 +1,22 @@
+# TRANSFORMER PROJECT 
+ This repository contains the basics and implementation of Transformer in Machine Learning. 
+
+## EXPLAINATION 
+  Transformer is a kind of neural network type of deep learning model/architecture that transforms one type of input into another type of output. They don't need text from start to end they soak in all at once in parallel.
+It learns context and thus generates the meaning by tracking the relationships in the sequential data just like the words in a sentence.
+
+They rely on a special operation called Attention or Self-Attention. The Attention block is also called the heart of the Transformer. 
+The second type is called feedforward neural network. It basically allows to store more data.
+
+ >   _**LLM**_ - LLM or Large Language Model are suffosticated mathematical model that predicts what will come next. In this the Backpropagation 
+  algorithm is used. Huge amount of parameter and large number of training data is given and the steps involved are Pretraining and Reinforcement 
+  Learning with Human Feedback (RLHF). All of this is possible by using a special computer chips called GPU's. 
+ 
+The data repeatedly flows through many different iterations. 
+
+Input/Lines are broken into little pieces/ small chunks which is known as Tokens. These Tokens are associated with a vectors (number which encode a piece). These Vectors are then passed through Attention Block by which the information is passed back and forth to update the values between them. _Attention Block figures out which words in context are relevant to update the meanings of the words and how they should be updated (in vector form)_. Then these vectors are passed through operation known as Multi-Layer Perceptron or Feed-forward layer. 
+It is repetitions of Attention and Multi-layer Perceptron and all these operations are done in parallel.
+
+In Deep Learning Tunable Parameters are set up which are known as Weights and the only way these parameters interact with data is through weighted sum. In Deep Learning there is pile of matrices (By Backpropagation). The weights are arranged in Matrices.
+
+* GPT or Generative Pre Trained Transformer uses a specific kind of neural network and converts one type to another like text to voice, text to image, etc. They learn from a massive amount of data i.e.Pre Trained and are bots that generates new text by the process of repeated prediction and sampling. Inside Matrix Vector Multiplication goes on. Break Lines into small chunks/tokens and turn it into vectors. All words -> Embedded Matrix. The dot product involve multiplying and the desired output is in probability distribution (Unembedding). 
